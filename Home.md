@@ -20,6 +20,9 @@
               Green, Red, Green
           before the driver would need notified to go get his/her paperwork from the shipping/receiving office.
 
+        * Set zoom, focus, and perimiter ability in order to avoid "false positives" due to other trucks 
+          tail/brake lights backing in or pulling out of the dock next to the one this app is "watching".
+
         * Set the ability to change the phone number that gets notified (In case user wants to plug a camera 
           into a tablet or laptop 
           with the app on it).   
