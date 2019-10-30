@@ -64,8 +64,3 @@
 
              
 <CENTER><H2>So, we know what we need to do, so let's "GreenGo&trade;!"</H2></CENTER>
-
-
-Robert Holt,
-Owner-CEO,
-Get Em Fast Internet Solutions
