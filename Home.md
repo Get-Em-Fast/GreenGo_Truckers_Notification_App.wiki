@@ -1,8 +1,8 @@
-<H5>Welcome to the GreenGo&trade;_Truckers_Notification_App wiki!</H5>
+<CENTER><H5>Welcome to the GreenGo&trade;_Truckers_Notification_App wiki!</H5>
 
     THE BEGINNING:
 
-<H3>Build a nice looking, easy to understand, user friendly UI, then add functionality, that will let the user:</H3>
+<H3>Build a nice looking, easy to understand, user friendly UI, then add functionality, that will let the user:</H3></CENTER>
  
         * Set the initial "Start Watching Light" to start watching on Green or Red light, as sometimes, the 
           dockworkers will let the dockplate (ramp) down immediately upon the truck/trailer "bumping" the dock, 
@@ -53,9 +53,9 @@
 
 <CENTER><H3>Now, Let's set up a couple of non-user paramaters.......</H3></CENTER>
 
-        * Set placemat for GreenGo&trade; Truckers Notification App logo. (Of Course!)
+        * Set placemat for the logo. (Of Course!)
 
-        * Set the ability for manufacturer(s) to install app in GreenGo&trade; Truckers Notification Cameras.
+        * Set the ability for manufacturer(s) to easily and efortlessly install app in cameras.
 
         * Set an optional (hidden) manufacturer logo placemat.
 
@@ -63,5 +63,9 @@
 
 
              
-<CENTER><H2>So, we know what we need to do, so let's "GreenGo&trade;!"</H25></CENTER>
+<CENTER><H2>So, we know what we need to do, so let's "GreenGo&trade;!"</H2></CENTER>
 
+
+Robert Holt,
+Owner-CEO,
+Get Em Fast Internet Solutions
